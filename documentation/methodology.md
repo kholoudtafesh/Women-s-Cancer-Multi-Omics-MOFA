@@ -13,3 +13,4 @@ The project uses MOFA2 for multi-omics factor analysis. The presentation reports
 ## Downstream analyses
 
 The source materials include survival analysis, biological interpretation of selected factors, and development or assessment of a 20-gene proxy signature with nomogram-related content.
+
