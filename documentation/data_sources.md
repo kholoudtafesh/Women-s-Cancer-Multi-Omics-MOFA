@@ -8,19 +8,20 @@ The project materials describe analyses based on The Cancer Genome Atlas (TCGA) 
 - OV
 - UCEC
 
-The R script uses UCSCXenaTools in its data acquisition workflow.
+The R script uses UCSC XenaTools for data acquisition.
 
 ## Molecular data types
 
 The source materials cover:
-- mRNA expression
-- miRNA expression
-- lncRNA expression
-- DNA methylation
+- mRNA — Gene Expression (GE)
+- miRNA — MicroRNA Expression (ME)
+- DNA Methylation (DM)
+- Copy Number Variation (CNV)
+
 
 ## Data included in this repository
 
-The repository is intended to contain the original analysis script and presentation, together with documentation. Raw TCGA data and patient-level datasets are not included.
+The repository contains the original analysis script and presentation, along with documentation. Raw TCGA data and patient-level datasets are not included.
 
 ## Data handling
 
