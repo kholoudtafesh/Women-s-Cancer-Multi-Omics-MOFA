@@ -1,4 +1,4 @@
-# Women’s Cancer Multi-Omics Integration and MOFA2
+# Multi-Omics Prognostic Marker Discovery and Survival Modelling: A Pan-Cancer Analysis of Women’s Specific Tumours
 
 **Researcher:** Kholoud Tafesh  
 **Project type:** Academic research and professional portfolio  
@@ -13,10 +13,10 @@ The repository is intended to document the research workflow and preserve the or
 ## Omics and analysis scope
 
 The source materials cover integration of multiple molecular data layers, including:
-- mRNA expression
-- miRNA expression
-- lncRNA expression
-- DNA methylation
+1. Gene Expression (GE): mRNA expression levels (how active genes are). 
+2. miRNA Expression (ME): Small non-coding RNAs that regulate genes. 
+3. Copy Number Variation (CNV): Structural duplications or deletions in the genome. 
+4. DNA Methylation (DM): Chemical tags on DNA that typically turn genes off. 
 
 The analyses presented in the project materials include:
 - TCGA data acquisition and preparation
@@ -48,22 +48,17 @@ The analyses presented in the project materials include:
     └── references.md
 ```
 
-## Source materials
-
-The original R script and project presentation are intended to be preserved without changing their scientific content. The Markdown-extension source file is an R script; a copy with the conventional `.R` extension is provided for easier identification and use.
 
 ## Data availability and privacy
 
-TCGA data are not bundled in this repository. The analysis script retrieves or processes data through its documented workflow. Do not commit patient-level data, credentials, tokens, private keys, local workspace files, or other restricted material.
+TCGA data are not bundled in this repository. The analysis script retrieves or processes data through its documented workflow.
+
 
 ## Reproducibility
 
-The original script contains machine-specific Windows paths. These paths may need to be adapted before the workflow can run in another environment. The source materials also contain points requiring verification, documented in [Limitations and reproducibility](documentation/limitations_and_reproducibility.md). Those points are recorded as review notes and have not been silently corrected.
+The original script contains machine-specific Windows paths. These paths may need to be adapted before the workflow can run in another environment.
 
-## Research integrity
-
-This repository distinguishes source-reported analyses from independently reproduced results. The inclusion of a result or analysis description does not by itself imply independent validation. No missing values, undocumented methods, or unsupported results are inferred or added.
 
 ## Citation
 
-If you use or refer to this project, cite the project author and the specific version or commit used. Add formal publication details here if a manuscript or publication becomes available.
+
