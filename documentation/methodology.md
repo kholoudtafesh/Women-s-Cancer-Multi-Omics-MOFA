@@ -13,7 +13,3 @@ The project uses MOFA2 for multi-omics factor analysis. The presentation reports
 ## Downstream analyses
 
 The source materials include survival analysis, biological interpretation of selected factors, and development or assessment of a 20-gene proxy signature with nomogram-related content.
-
-## Reproducibility note
-
-Exact preprocessing, filtering, sample matching, model settings, and downstream statistical details should be taken from the original R script and presentation. Any unresolved issues are listed in [Limitations and reproducibility](limitations_and_reproducibility.md). This summary intentionally avoids filling in methodological details that are not established by the available source materials.
