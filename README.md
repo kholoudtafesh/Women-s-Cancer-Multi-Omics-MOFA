@@ -40,10 +40,10 @@ The analyses presented in the project materials include:
 │   ├── methodology.md
 │   ├── data_sources.md
 │   ├── software_and_dependencies.md
-│   └── limitations_and_reproducibility.md
+│   └── 
 ├── results/
 │   ├── figures/README.md
-│   └── tables/README.md
+│   └── 
 └── references/
     └── references.md
 ```
