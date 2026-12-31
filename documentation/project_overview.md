@@ -13,7 +13,7 @@ The project investigates multi-omics patterns across four women's cancer cohorts
 
 ## Molecular data layers
 
-The source materials describe mRNA, miRNA, lncRNA, and DNA methylation data.
+The source materials describe mRNA, miRNA, CNV, and DNA methylation data.
 
 ## Analysis themes documented in the supplied materials
 
