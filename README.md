@@ -42,7 +42,7 @@ The analyses presented in the project materials include:
 │   ├── software_and_dependencies.md
 │   └── 
 ├── results/
-│   ├── figures/README.md
+│   ├── figures/
 │   └── 
 └── references/
     └── references.md
