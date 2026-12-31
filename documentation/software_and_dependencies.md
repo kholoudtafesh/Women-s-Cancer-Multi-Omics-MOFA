@@ -6,7 +6,7 @@ The project is implemented primarily in R. The source script includes the use of
 
 ## Reproducibility requirements
 
-The complete package list and exact versions should be verified from the original script and the environment in which the analysis was run. A verified lockfile or complete session record was not supplied with the project materials reviewed for this repository.
+The complete package list and exact versions should be verified from the original script and the environment in which the analysis was run.
 
 Before reproducing the workflow:
 1. Review the package-loading and installation sections of the original R script.
@@ -15,4 +15,3 @@ Before reproducing the workflow:
 4. Update machine-specific paths for the local environment without changing the scientific analysis logic.
 5. Record software versions and execution details for the reproduced run.
 
-No unverified package versions are asserted in this document.
