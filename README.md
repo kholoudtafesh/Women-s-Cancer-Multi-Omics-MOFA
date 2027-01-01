@@ -41,7 +41,8 @@ The repository preserves the supplied analysis script and presentation. Reported
 │   ├── methodology.md
 │   ├── data_sources.md
 │   ├── software_and_dependencies.md
-│   └── limitations_and_reproducibility.md
+│   ├── limitations_and_reproducibility.md
+│   └── leishmania_major_project.md
 ├── results/
 │   ├── figures/
 │   │   ├── README.md
@@ -71,30 +72,43 @@ The original script contains machine-specific Windows paths that need to be adap
 
 The 20-gene proxy signature is scored and correlated with Factor 13 within the TCGA analysis context in the supplied script. This is an internal proxy-score assessment, not independent external-cohort validation.
 
+---
 
 ## Additional research project: *Leishmania major* target prioritization and auditable molecular docking
 
-**Project:** *Transparent target prioritization in Leishmania major and a fully auditable AutoDock Vina workflow for the platelet-activating factor acetylhydrolase LmjF.35.3020 (UniProt E9AFC6)*  
+**Title:** *Transparent target prioritization in Leishmania major and a fully auditable AutoDock Vina workflow for the platelet-activating factor acetylhydrolase LmjF.35.3020 (UniProt E9AFC6)*
+
 **Researcher:** Kholoud Tafesh  
-**Contribution:** First author and Work Package Leader; independently performed the computational analyses.  
-**Output:** Zenodo preprint/research record, published October 2026.  
-**DOI:** [10.5281/zenodo.23642605](https://doi.org/10.5281/zenodo.23642605)
+**Role:** First Author and Work Package Leader  
+**Contribution:** Independently conducted the computational analyses and wrote the manuscript.  
+**Supervisor:** Dr. Nourhan Hassan  
+**Research output:** Zenodo preprint/research record (October 2026)  
+**DOI:** [10.5281/zenodo.23642605](https://doi.org/10.5281/zenodo.23642605) · [Zenodo record](https://zenodo.org/records/23642605)
 
-This project developed an auditable computational workflow for prioritizing putative drug targets in *Leishmania major*, followed by a detailed structural and docking case study of LmjF.35.3020, annotated as a platelet-activating factor acetylhydrolase (PAF-AH; UniProt E9AFC6).
+This project presents an auditable computational framework for prioritizing putative drug targets in *Leishmania major*, followed by a detailed sequence, structural, and molecular-docking case study of LmjF.35.3020, annotated as a platelet-activating factor acetylhydrolase (PAF-AH; UniProt E9AFC6).
 
-**Analysis scope and reported outputs**
-- Audited a master set of **6,457 parasite proteins**, documenting heterogeneous functional annotation coverage: InterPro **54.11%**, Gene Ontology **29.72%**, and KEGG **2.85%**.
-- Recovered and regenerated composite scores for **6,266 proteins (97.04%)**; the reported shortlist exports comprise **52 candidates** and a nested **40-protein shortlist**.
-- Characterized LmjF.35.3020 at the sequence and structural levels, including the reported Ser266–His390–Asp299 catalytic triad and predicted binding-pocket geometry.
-- Documented a compound-selection cascade of **1,514 compounds**, followed by an AutoDock Vina **1.2.5** screen of **77 ligands**. Reported best-pose scores ranged from **−10.390 to −4.604 kcal/mol**, with a median of **−7.18 kcal/mol**.
+### Scope and reported outputs
 
-**Interpretation and limitations**
-The Zenodo record itself notes that the composite score is an unweighted sum of five components, that two component labels result in InterPro annotation being counted twice, and that the predicted-essentiality component is based on an upper-quartile ortholog-count threshold rather than direct genetic evidence. It also reports that rank order is robust under reweighting while the leading ten targets are not, and that exported tiers are curated rather than strictly score-ranked.
+- Audited a master set of **6,457 parasite proteins**, with functional annotation coverage reported as **54.11% InterPro**, **29.72% Gene Ontology**, and **2.85% KEGG**.
+- Recovered and regenerated composite scores for **6,266 proteins (97.04%)**.
+- Documented a **52-protein candidate export** and a nested **40-protein shortlist**.
+- Examined LmjF.35.3020 in the context of the PAF-AH family and alpha/beta-hydrolase fold; the record reports a complete **Ser266–His390–Asp299 catalytic triad** and predicted binding-pocket geometry.
+- Documented a compound-selection cascade of **1,514 compounds**, followed by an **AutoDock Vina 1.2.5** screen of **77 ligands**.
+- Reported best-pose scores ranging from **−10.390 to −4.604 kcal/mol**, with a median of **−7.18 kcal/mol**.
 
-The docking results are computational pose-ranking predictions, not evidence of experimental binding or inhibitory activity. The record notes the absence of decoy screening and counter-docking. The project should therefore be described as computational target prioritization and workflow development, not experimental target validation or drug discovery validation.
+### Interpretation and limitations
 
+The Zenodo record documents important qualifications to the prioritization framework: the composite score is an unweighted sum of five components; two component labels mean InterPro annotation is counted twice; and the predicted-essentiality component is based on an upper-quartile ortholog-count threshold rather than direct genetic evidence. The record also reports that overall rank order is robust to reweighting, while the leading ten proteins are not, and that exported tiers are curated rather than strictly score-ranked.
 
-## Citation
+The docking outputs are computational pose-ranking predictions, not experimental evidence of binding or inhibitory activity. The record notes that decoy screening and counter-docking were not performed. Accordingly, this work is presented as computational target prioritization, structural assessment, and reproducible workflow development—not experimental target validation.
+
+For the full project description and contribution statement, see [the dedicated project page](documentation/leishmania_major_project.md).
+
+## Reference
+
+Tafesh K, et al. *Transparent target prioritization in Leishmania major and a fully auditable AutoDock Vina workflow for the platelet-activating factor acetylhydrolase LmjF.35.3020 (UniProt E9AFC6).* Zenodo. October 2026. [https://doi.org/10.5281/zenodo.23642605](https://doi.org/10.5281/zenodo.23642605)
+
+## Citation for the multi-omics project
 
 The project script identifies the following related study; see [References](references/references.md) for the citation recorded in the source materials:
 
