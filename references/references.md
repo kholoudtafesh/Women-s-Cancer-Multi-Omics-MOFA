@@ -12,7 +12,3 @@ Nguyen R, Vafaee F. Multi-omics prognostic marker discovery and survival modelli
 - reticulate: R package used in the computational workflow.
 
 Add full software and dataset citations only after confirming the exact versions, accessions, and resources used in the final analysis.
-
-## Additional research output: *Leishmania major* target prioritization and molecular docking
-
-Tafesh K, et al. *Transparent target prioritization in Leishmania major and a fully auditable AutoDock Vina workflow for the platelet-activating factor acetylhydrolase LmjF.35.3020 (UniProt E9AFC6).* Zenodo. October 2026. doi: [10.5281/zenodo.23642605](https://doi.org/10.5281/zenodo.23642605). [Record](https://zenodo.org/records/23642605).
