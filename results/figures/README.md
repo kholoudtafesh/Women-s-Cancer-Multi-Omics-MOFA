@@ -14,4 +14,3 @@ This directory currently contains 11 PNG figure files associated with the projec
 - `Prognostic Nomogram integrating Factor13 with Clinical Features.png`
 - `Validation of Factor13 Proxy Signature.png`
 
-Before publication or reuse, confirm each figure's underlying data, statistical annotations, cohort definition, and correspondence to the final analysis script. In particular, distinguish internal proxy-signature correlation from independent external validation.
